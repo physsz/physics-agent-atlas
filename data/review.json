@@ -1,0 +1,801 @@
+{
+  "checked": "2026-12-09",
+  "seedTitle": "Quantum Index · Agent research atlas",
+  "seedDate": "2026-11-22",
+  "seedCount": 39,
+  "seedAudit": [
+    {
+      "id": "squadds",
+      "decision": "corrected",
+      "reason": "Classified the agent interface as infrastructure; separated database experimental validation from an unestablished autonomous fabrication loop.",
+      "name": "SQuADDS",
+      "sources": [
+        {
+          "label": "SQuADDS release notes",
+          "url": "https://lfl-lab.github.io/SQuADDS/source/release_notes.html"
+        },
+        {
+          "label": "arXiv 2312.13483",
+          "url": "https://arxiv.org/abs/2312.13483"
+        }
+      ]
+    },
+    {
+      "id": "phido",
+      "decision": "kept",
+      "reason": "Primary abstract confirms multi-agent photonic layout generation and computational mask evaluation; removed unneeded success-rate figures.",
+      "name": "PhIDO",
+      "sources": [
+        {
+          "label": "arXiv 2508.14123",
+          "url": "https://arxiv.org/abs/2508.14123"
+        }
+      ]
+    },
+    {
+      "id": "photonic-experiment-meta-design",
+      "decision": "corrected",
+      "reason": "Classified as a specialized generative transformer and added the documented extrapolation failures; optical setups are computational designs.",
+      "name": "Photonic experiment meta-design",
+      "sources": [
+        {
+          "label": "Journal article",
+          "url": "https://www.nature.com/articles/s42256-025-01153-0"
+        }
+      ]
+    },
+    {
+      "id": "hera",
+      "decision": "kept",
+      "reason": "Primary abstract confirms cryogenic measurement, a blinded two-device comparison, and reliance on curated laboratory knowledge.",
+      "name": "HERA",
+      "sources": [
+        {
+          "label": "arXiv 2610.39074",
+          "url": "https://arxiv.org/abs/2610.39074"
+        }
+      ]
+    },
+    {
+      "id": "quanta",
+      "decision": "kept",
+      "reason": "Primary abstract confirms PPMS-based materials measurements, specialized agents, and a deterministic control layer.",
+      "name": "QUANTA",
+      "sources": [
+        {
+          "label": "arXiv 2610.38850",
+          "url": "https://arxiv.org/abs/2610.38850"
+        }
+      ]
+    },
+    {
+      "id": "qis-cluster-tool",
+      "decision": "corrected",
+      "reason": "Retained as documented fabrication infrastructure; no LLM-led experimental study is established by the lab account.",
+      "name": "QIS cluster tool",
+      "sources": [
+        {
+          "label": "Berkeley Lab",
+          "url": "https://newscenter.lbl.gov/2026/02/11/a-robot-pizza-chef-serving-up-better-quantum-computers/"
+        }
+      ]
+    },
+    {
+      "id": "k-agents",
+      "decision": "kept",
+      "reason": "Published full text supports physical gate calibration and three-qubit GHZ preparation/tomography under human instructions.",
+      "name": "k-agents",
+      "sources": [
+        {
+          "label": "Published paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546452/"
+        }
+      ]
+    },
+    {
+      "id": "vibe-calibration",
+      "decision": "kept",
+      "reason": "Primary abstract confirms hardware bring-up; retained the unequal-coverage limitation of the headline timing comparison and omitted detailed fit metrics not rechecked here.",
+      "name": "Vibe Calibration",
+      "sources": [
+        {
+          "label": "arXiv 2606.22376",
+          "url": "https://arxiv.org/abs/2606.22376"
+        }
+      ]
+    },
+    {
+      "id": "llm-assisted-qubit-experiments",
+      "decision": "kept",
+      "reason": "Primary abstract supports resonator characterization and reproduction of a QND protocol with generated tools.",
+      "name": "LLM-assisted qubit experiments",
+      "sources": [
+        {
+          "label": "arXiv 2603.08801",
+          "url": "https://arxiv.org/abs/2603.08801"
+        }
+      ]
+    },
+    {
+      "id": "native-artiq-control",
+      "decision": "kept",
+      "reason": "Primary abstract confirms native ARTIQ code, physical calcium-platform deployment, guided stabilization, and interface-only ytterbium portability.",
+      "name": "Native ARTIQ control",
+      "sources": [
+        {
+          "label": "arXiv 2606.27231",
+          "url": "https://arxiv.org/abs/2606.27231"
+        }
+      ]
+    },
+    {
+      "id": "vf-qctrl",
+      "decision": "corrected",
+      "reason": "Latest arXiv v2 renames the framework VibeFn-QCtrl; retained numerical evidence and omitted the seed's task count.",
+      "name": "VF-QCTRL",
+      "sources": [
+        {
+          "label": "arXiv 2605.26021",
+          "url": "https://arxiv.org/abs/2605.26021"
+        }
+      ]
+    },
+    {
+      "id": "qora",
+      "decision": "kept",
+      "reason": "Primary abstract supports physical spin-1 ensemble coherence improvement and subsequent human interpretation; removed specific measurements not rechecked in full text.",
+      "name": "QORA",
+      "sources": [
+        {
+          "label": "arXiv 2611.21765",
+          "url": "https://arxiv.org/abs/2611.21765"
+        }
+      ]
+    },
+    {
+      "id": "autonomous-nv-sensing",
+      "decision": "kept",
+      "reason": "Primary abstract confirms physical NV measurements and tentative carbon-13 interpretation; distinguishes offline tests.",
+      "name": "Autonomous NV sensing",
+      "sources": [
+        {
+          "label": "arXiv 2607.25145",
+          "url": "https://arxiv.org/abs/2607.25145"
+        }
+      ]
+    },
+    {
+      "id": "autonomous-spin-qubit-tuning",
+      "decision": "kept",
+      "reason": "Published abstract confirms physical Ge/Si nanowire tuning with deep learning, computer vision and Bayesian optimization, not an LLM.",
+      "name": "Autonomous spin-qubit tuning",
+      "sources": [
+        {
+          "label": "arXiv 2402.03931",
+          "url": "https://arxiv.org/abs/2402.03931"
+        },
+        {
+          "label": "Journal article",
+          "url": "https://www.nature.com/articles/s41928-025-01562-4"
+        }
+      ]
+    },
+    {
+      "decision": "kept",
+      "entryIds": [
+        "bivariate-bicycle-code-discovery"
+      ],
+      "reason": "Primary abstract supports the workflow. Distance certification is explicitly distinguished from upper bounds; numeric performance claims are omitted for concision.",
+      "id": "bivariate-bicycle-code-discovery",
+      "name": "Bivariate bicycle code discovery",
+      "sources": [
+        {
+          "label": "arXiv 2606.02418",
+          "url": "https://arxiv.org/abs/2606.02418"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "structured-concept-evolution"
+      ],
+      "reason": "The latest v2 (4 November 2026) adds circuit-level logical-error optimization and exact certification of leading distances; code-capacity-only labeling is outdated.",
+      "id": "structured-concept-evolution",
+      "name": "Structured concept evolution",
+      "sources": [
+        {
+          "label": "arXiv 2606.24808",
+          "url": "https://arxiv.org/abs/2606.24808"
+        }
+      ]
+    },
+    {
+      "decision": "kept",
+      "entryIds": [
+        "omniqec"
+      ],
+      "reason": "Primary abstract supports the two-level search. Evidence is simulation; cross-code comparisons require noise, decoder, connectivity and full qubit-budget context.",
+      "id": "omniqec",
+      "name": "OmniQEC",
+      "sources": [
+        {
+          "label": "arXiv 2607.25865",
+          "url": "https://arxiv.org/abs/2607.25865"
+        }
+      ]
+    },
+    {
+      "decision": "kept",
+      "entryIds": [
+        "fault-tolerant-circuit-discovery"
+      ],
+      "reason": "Full-paper verification confirms program evolution and exhaustive checks within a specified fault model. The illustrative single-fault count is not generalized.",
+      "id": "fault-tolerant-circuit-discovery",
+      "name": "Fault-tolerant circuit discovery",
+      "sources": [
+        {
+          "label": "arXiv 2611.18504",
+          "url": "https://arxiv.org/abs/2611.18504"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "mapping-topological-codes-to-hardware"
+      ],
+      "reason": "Title and limits explicitly identify a hardware model. Lean verifies a contract about the effective Hamiltonian; this is not a physical device demonstration.",
+      "id": "mapping-topological-codes-to-hardware",
+      "name": "Mapping topological codes to hardware",
+      "sources": [
+        {
+          "label": "arXiv 2611.03329",
+          "url": "https://arxiv.org/abs/2611.03329"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "qldpc-challenge"
+      ],
+      "reason": "Use the official announcement’s QEC Challenge title and classify as benchmark infrastructure. Distance-refutation searches are not lower-bound certificates.",
+      "id": "qldpc-challenge",
+      "name": "qLDPC Challenge",
+      "sources": [
+        {
+          "label": "Unitary Foundation",
+          "url": "https://unitary.foundation/posts/2026_qec_challenge/"
+        },
+        {
+          "label": "Code and documentation",
+          "url": "https://github.com/unitaryfoundation/qldpc-challenge"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "alphaqubit",
+        "rl-control-of-qec"
+      ],
+      "reason": "Split neural decoding of recorded processor data from a separate reinforcement-learning feedback-control experiment. Both are specialized non-LLM systems.",
+      "id": "alphaqubit-and-rl-control",
+      "name": "AlphaQubit and RL control",
+      "sources": [
+        {
+          "label": "Published paper",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11602728/"
+        },
+        {
+          "label": "Google Research",
+          "url": "https://research.google/pubs/reinforcement-learning-control-of-quantum-error-correction/"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "qubrio"
+      ],
+      "reason": "Full-paper methods explicitly evaluate runtime and fidelity with a neutral-atom hardware simulator, not measured quantum-hardware execution.",
+      "id": "qubrio",
+      "name": "Qubrio",
+      "sources": [
+        {
+          "label": "arXiv 2611.02269",
+          "url": "https://arxiv.org/abs/2611.02269"
+        },
+        {
+          "label": "Code and documentation",
+          "url": "https://github.com/crosaa/Qubrio"
+        }
+      ]
+    },
+    {
+      "decision": "kept",
+      "entryIds": [
+        "automated-circuit-optimization"
+      ],
+      "reason": "Primary abstract supports frozen problem-specific verifiers and the three optimization tasks. Exactness is limited to the specified verifier.",
+      "id": "automated-circuit-optimization",
+      "name": "Automated circuit optimization",
+      "sources": [
+        {
+          "label": "arXiv 2610.31352",
+          "url": "https://arxiv.org/abs/2610.31352"
+        }
+      ]
+    },
+    {
+      "decision": "kept",
+      "entryIds": [
+        "resource-efficient-quantum-circuits"
+      ],
+      "reason": "Primary abstract supports evolutionary circuit search and separate task evaluation. Resource counts are not equated with experimental speedups.",
+      "id": "resource-efficient-quantum-circuits",
+      "name": "Resource-efficient quantum circuits",
+      "sources": [
+        {
+          "label": "arXiv 2610.22367",
+          "url": "https://arxiv.org/abs/2610.22367"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "verifiable-quantum-circuit-compilation"
+      ],
+      "reason": "Classify the official competition and kickmix testing interface as benchmark infrastructure. Randomized acceptance is not formal equivalence proof.",
+      "id": "verifiable-quantum-circuit-compilation",
+      "name": "Verifiable quantum circuit compilation",
+      "sources": [
+        {
+          "label": "Google competition description",
+          "url": "https://opensource.googleblog.com/2026/10/announcing-verifiable-quantum-circuit-compilation-competition-on-kaggle.html"
+        },
+        {
+          "label": "Code and documentation",
+          "url": "https://github.com/quantumlib/Qualtran"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "qiskit-code-assistant",
+        "qiskit-mcp-servers"
+      ],
+      "reason": "Split the specialized code model from the separately documented tool protocol servers. Neither by itself establishes autonomous scientific discovery.",
+      "id": "qiskit-code-assistant-and-mcp",
+      "name": "Qiskit Code Assistant and MCP",
+      "sources": [
+        {
+          "label": "IBM Research",
+          "url": "https://research.ibm.com/publications/qiskit-code-assistant-training-llms-for-generating-quantum-computing-code"
+        },
+        {
+          "label": "IBM documentation",
+          "url": "https://quantum.cloud.ibm.com/docs/en/guides/qiskit-mcp-servers"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "qagent"
+      ],
+      "reason": "Review the latest v2; full-paper methods describe simulated detuning for calibration. Add simulation evidence without inferring a hardware experiment.",
+      "id": "qagent",
+      "name": "QAgent",
+      "sources": [
+        {
+          "label": "arXiv 2508.20134",
+          "url": "https://arxiv.org/abs/2508.20134"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "qcircuitbench",
+        "quantum-code-evaluator-audit"
+      ],
+      "reason": "Split a published benchmark from a separate preprint audit and new evaluator. Audit defects are scoped to examined suites and versions.",
+      "id": "qcircuitbench-and-evaluator-audits",
+      "name": "QCircuitBench and evaluator audits",
+      "sources": [
+        {
+          "label": "NeurIPS proceedings",
+          "url": "https://proceedings.nips.cc/paper_files/paper/2025/hash/3e343c7fa87656d7e88e9a83cb2a5d10-Abstract-Datasets_and_Benchmarks_Track.html"
+        },
+        {
+          "label": "arXiv 2610.28678",
+          "url": "https://arxiv.org/abs/2610.28678"
+        }
+      ]
+    },
+    {
+      "decision": "corrected",
+      "entryIds": [
+        "alphatensor-quantum"
+      ],
+      "reason": "Replace preprint-only provenance with the 2025 Nature Machine Intelligence paper. Non-LLM RL; exact optimality checks apply only to some small instances.",
+      "id": "alphatensor-quantum",
+      "name": "AlphaTensor-Quantum",
+      "sources": [
+        {
+          "label": "arXiv 2402.14396",
+          "url": "https://arxiv.org/abs/2402.14396"
+        }
+      ]
+    },
+    {
+      "id": "variational-circuit-design",
+      "decision": "corrected",
+      "reason": "Kept the agent workflow and benchmark scope; used the broader LLM-agent classification because the primary abstract identifies seven components, not a verified agent count.",
+      "sources": [
+        {
+          "label": "Primary paper (v1)",
+          "url": "https://arxiv.org/abs/2606.13380v1"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "Variational circuit design"
+    },
+    {
+      "id": "gpt-qe",
+      "decision": "corrected",
+      "reason": "Latest checked v2 calls GQE outside the variational quantum algorithm paradigm and reports real quantum hardware. Reclassified as a specialized generative model and included hardware evidence.",
+      "sources": [
+        {
+          "label": "Primary paper (v2)",
+          "url": "https://arxiv.org/abs/2401.09253v2"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "GPT-QE"
+    },
+    {
+      "id": "sqd-agent",
+      "decision": "corrected",
+      "reason": "Kept the primary abstract-supported chemistry workflow and hardware claim. Removed unverified backend, molecule/basis and circuit details from the seed.",
+      "sources": [
+        {
+          "label": "Primary paper (v2)",
+          "url": "https://arxiv.org/abs/2609.39302v2"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "SQD-Agent"
+    },
+    {
+      "id": "protocol-guided-quantum-programs",
+      "decision": "kept",
+      "reason": "Primary abstract supports matched protocol-guided experiments and IBM QPU deployment. Retained the distinction between successful execution and scientifically useful kernels.",
+      "sources": [
+        {
+          "label": "Primary paper (v1)",
+          "url": "https://arxiv.org/abs/2609.20258v1"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "Protocol-guided quantum programs"
+    },
+    {
+      "id": "llm-qubo",
+      "decision": "corrected",
+      "reason": "Classified as an LLM-based formulation tool rather than open-ended scientific agency; the primary paper validates with classical solvers, not quantum acceleration.",
+      "sources": [
+        {
+          "label": "Primary paper (v1)",
+          "url": "https://arxiv.org/abs/2509.00099v1"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "LLM-QUBO"
+    },
+    {
+      "id": "formally-verified-quantum-programs",
+      "decision": "corrected",
+      "reason": "Reviewed latest v3 rather than seed v2; omitted version-dependent speedup and gate-count details. Proof and resource claims are attributed to authors, without an independent kernel audit.",
+      "sources": [
+        {
+          "label": "Primary paper (v3)",
+          "url": "https://arxiv.org/abs/2611.09822v3"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "Formally verified quantum programs"
+    },
+    {
+      "id": "lean-quantumalg-and-ax-prover",
+      "decision": "corrected",
+      "reason": "Retained Lean-QuantumAlg as a separate framework. Quarantined Ax-Prover performance claims: the official arXiv v5 record is withdrawn by arXiv Admin and has no current PDF. Withdrawal is not an independent judgment of every earlier claim.",
+      "quarantinedSources": [
+        {
+          "label": "Ax-Prover withdrawn record",
+          "url": "https://arxiv.org/abs/2510.12787v5"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Primary paper (v2)",
+          "url": "https://arxiv.org/abs/2610.30216v2"
+        },
+        {
+          "label": "Ax-Prover withdrawn record",
+          "url": "https://arxiv.org/abs/2510.12787v5"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "Lean-QuantumAlg and Ax-Prover"
+    },
+    {
+      "id": "aaronson-ambainis-conjecture",
+      "decision": "corrected",
+      "reason": "Primary proof and independent exposition support the AI-assisted account. Lean claims remain author-reported; clarified query-model and most-input qualifications, and the non-public discovery model.",
+      "sources": [
+        {
+          "label": "Primary paper (v1)",
+          "url": "https://arxiv.org/abs/2611.09773v1"
+        },
+        {
+          "label": "Independent exposition and account of AI assistance",
+          "url": "https://arxiv.org/abs/2611.11626v1"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "Aaronson–Ambainis conjecture"
+    },
+    {
+      "id": "quantum-agents-for-algorithmic-discovery",
+      "decision": "kept",
+      "reason": "Primary abstract supports reinforcement-learning rediscovery. Explicitly categorized as a non-LLM comparator, not evidence of general language-agent discovery.",
+      "sources": [
+        {
+          "label": "Primary paper (v1)",
+          "url": "https://arxiv.org/abs/2510.08159v1"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "Quantum agents for algorithmic discovery"
+    },
+    {
+      "id": "autonomous-tensor-network-simulation",
+      "decision": "kept",
+      "reason": "Primary abstract supports documentation-assisted multi-agent tensor-network simulation. Clarified classical numerical evidence and avoided presenting benchmark success as a universal rate.",
+      "sources": [
+        {
+          "label": "Primary paper (v1)",
+          "url": "https://arxiv.org/abs/2601.10194v1"
+        }
+      ],
+      "checked": "2026-12-09",
+      "name": "Autonomous tensor-network simulation"
+    }
+  ],
+  "searchLog": [
+    {
+      "subjects": [
+        "General physics",
+        "Fluid mechanics",
+        "Tools & benchmarks"
+      ],
+      "queries": [
+        "LLM agent computational fluid dynamics OpenFOAM agent paper",
+        "physics research agents autonomous discovery physics",
+        "physics agent benchmark PhysGym",
+        "SciCode scientist code generation benchmark",
+        "active flow control deep reinforcement learning Rabault"
+      ],
+      "scope": "Primary abstracts and official conference pages checked. Selected physics-focused benchmarks and simulator agents; excluded similarly named graphics-only PhysAgent systems and broad biology benchmarks from this expansion.",
+      "date": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "scope": "Seed device/control entries 0–13",
+      "method": "Opened every original primary paper or official documentation URL; checked titles, abstracts, current versions, and selected full-text result/discussion passages.",
+      "result": "All 14 resolved to identifiable primary sources. No seed entry remains unresolved. Numerical claims were omitted unless necessary; no code or laboratory workflow was executed."
+    },
+    {
+      "date": "2026-12-09",
+      "query": "ChemCrow Augmenting large-language models with chemistry tools Nature Machine Intelligence",
+      "result": "Verified author arXiv abstract and publisher metadata; selected ChemCrow."
+    },
+    {
+      "date": "2026-12-09",
+      "query": "Autonomous chemical research with large language models Coscientist Nature 2023",
+      "result": "Read publisher article and architecture/results passages; selected Coscientist."
+    },
+    {
+      "date": "2026-12-09",
+      "query": "An autonomous laboratory for the accelerated synthesis of novel materials A-Lab Nature 2023",
+      "result": "Publisher article now titled 'inorganic materials'; read January 2026 correction and used corrected scope. Classified as non-LLM comparator."
+    },
+    {
+      "date": "2026-12-09",
+      "query": "A mobile robotic chemist Nature 2020 Burger",
+      "result": "Verified publisher abstract; selected as Bayesian-search robotic comparator."
+    },
+    {
+      "date": "2026-12-09",
+      "query": "MatterGen generative model inorganic materials design Nature 2025 paper",
+      "result": "Verified publisher abstract and author preprint; selected as generative comparator with one reported experimental validation."
+    },
+    {
+      "date": "2026-12-09",
+      "scope": "Chemputation follow-up",
+      "method": "Opened arXiv:2410.06384 discovered in primary-source searches.",
+      "result": "Author abstract explicitly reports physical synthesis reproductions. Selected as literature-to-experiment agent workflow."
+    },
+    {
+      "date": "2026-12-09",
+      "scope": "Access limits",
+      "result": "Some publisher URLs were initially unavailable through direct retrieval; accessible publisher pages were used. The MatterGen record uses its publisher article. This was a bounded, purposive review, not an exhaustive search or independent reproduction."
+    },
+    {
+      "scope": "Seed indices 14–28 inclusive",
+      "method": "Opened every seed paper or official documentation source. Checked current version metadata and, where needed, full-paper methods for formal-certification and hardware claims. Findings are author-reported, not independently reproduced.",
+      "date": "2026-12-09"
+    },
+    {
+      "scope": "Version-sensitive QEC claims",
+      "sources": [
+        "https://arxiv.org/abs/2606.24808v2",
+        "https://arxiv.org/html/2611.03329v1",
+        "https://arxiv.org/html/2611.18504v2"
+      ],
+      "finding": "Structured concept evolution v2 includes circuit-level optimization. Lean mapping is a modeled-Hamiltonian certificate. Fault-tolerance checks are restricted to declared fault order."
+    },
+    {
+      "scope": "Hardware versus simulation",
+      "sources": [
+        "https://arxiv.org/html/2611.02269v1",
+        "https://arxiv.org/html/2508.20134v2",
+        "https://research.google/pubs/reinforcement-learning-control-of-quantum-error-correction/",
+        "https://www.nature.com/articles/s41586-024-08148-8"
+      ],
+      "finding": "Qubrio and QAgent use simulations for the relevant hardware claims; AlphaQubit uses recorded processor data; the separate RL QEC controller reports an experimental Willow feedback result."
+    },
+    {
+      "scope": "Infrastructure and benchmark classification",
+      "sources": [
+        "https://unitary.foundation/posts/2026_qec_challenge/",
+        "https://quantum.cloud.ibm.com/docs/en/guides/qiskit-mcp-servers",
+        "https://opensource.googleblog.com/2026/10/announcing-verifiable-quantum-circuit-compilation-competition-on-kaggle.html"
+      ],
+      "finding": "Distinguish callable tools and public evaluators from agents. The challenge’s search-based distance checks and kickmix randomized tests have different evidence strength from exact or formal proofs."
+    },
+    {
+      "scope": "Published status and bounded expansion",
+      "queries": [
+        "AlphaTensor Quantum circuit optimization published Nature 2025 Ruiz 2402.14396",
+        "AlphaQubit 2 scalable real time neural decoder",
+        "QBugLM OpenQASM agent benchmark",
+        "Optimizing Quantum Error Correction Codes with Reinforcement Learning Nautrup"
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s42256-025-01001-1",
+        "https://arxiv.org/abs/2512.07737v2",
+        "https://arxiv.org/abs/2606.07314v1",
+        "https://quantum-journal.org/papers/q-2019-12-16-215/"
+      ],
+      "finding": "Verified AlphaTensor-Quantum version of record and added three directly relevant comparators/benchmarks. QBugLM arXiv metadata identifies IEEE QSW 2026 publication."
+    },
+    {
+      "scope": "Access and survey limits",
+      "finding": "Some Nature and PMC direct opens were restricted; official publication pages and primary publisher-indexed abstracts supplied the bounded claims. Repository code was not executed. Omission of a repository link does not indicate absence of code. This slice is a targeted expansion, not exhaustive literature coverage."
+    },
+    {
+      "subject": "Seed verification",
+      "queries": [
+        "Directly opened every primary source for seed rows 29–38; checked latest version, abstract, authors and publication metadata."
+      ],
+      "outcome": "Ten seed rows reviewed; nine retained with corrected or clarified scope and one bundled row narrowed to Lean-QuantumAlg. Ax-Prover claims quarantined because its official record is withdrawn.",
+      "sources": [
+        {
+          "label": "Withdrawn Ax-Prover record",
+          "url": "https://arxiv.org/abs/2510.12787v5"
+        }
+      ],
+      "checked": "2026-12-09"
+    },
+    {
+      "subject": "Many-body physics",
+      "queries": [
+        "site:arxiv.org large language model agent tensor network condensed matter autonomous physics",
+        "site:arxiv.org \"agent\" \"condensed matter\" simulation LLM"
+      ],
+      "outcome": "Selected TNLean autoformalization, QuantumMatterExplorer and Boltzmann-machine cluster updates. The latter is explicitly a non-LLM historical comparator. The retained seed also includes numerical tensor-network agents. No claim of exhaustive coverage.",
+      "sources": [
+        {
+          "label": "Tensor-network autoformalization / TNLean",
+          "url": "https://arxiv.org/abs/2607.07857v1"
+        },
+        {
+          "label": "QuantumMatterExplorer",
+          "url": "https://arxiv.org/abs/2610.32001v1"
+        },
+        {
+          "label": "Boltzmann machines discover cluster updates",
+          "url": "https://arxiv.org/abs/1702.08586v1"
+        }
+      ],
+      "checked": "2026-12-09"
+    },
+    {
+      "subject": "Field theory",
+      "queries": [
+        "site:arxiv.org LLM agent quantum field theory amplitudes",
+        "site:arxiv.org \"agent\" \"scattering amplitudes\"",
+        "site:arxiv.org \"language model\" \"scattering amplitudes\"",
+        "site:arxiv.org \"reinforcement learning\" \"conformal bootstrap\""
+      ],
+      "outcome": "Selected LaMET-Agent plus explicitly non-LLM conformal-bootstrap and lattice-sampling comparators. Related bootstrap short and long papers were grouped as one study. This bounded search did not establish an additional qualifying LLM-agent scattering-amplitude study; absence from the catalogue is not evidence of nonexistence.",
+      "sources": [
+        {
+          "label": "LaMET-Agent",
+          "url": "https://arxiv.org/abs/2609.32225v1"
+        },
+        {
+          "label": "Conformal bootstrap with reinforcement learning",
+          "url": "https://arxiv.org/abs/2108.09330v3"
+        },
+        {
+          "label": "Generative Monte Carlo for lattice fields",
+          "url": "https://arxiv.org/abs/1904.12072v3"
+        }
+      ],
+      "checked": "2026-12-09"
+    },
+    {
+      "subject": "Gravity",
+      "queries": [
+        "site:arxiv.org autonomous agent cosmology general relativity gravitational waves",
+        "site:arxiv.org \"agent\" \"cosmology\" \"language\"",
+        "site:arxiv.org \"agent\" \"gravitational\" \"language model\"",
+        "site:arxiv.org reinforcement learning string vacua gravity",
+        "site:arxiv.org \"reinforcement learning\" \"string\" \"vacua\""
+      ],
+      "outcome": "Selected cosmological data analysis with cmbagent and two theoretical string-vacuum search comparators. No qualifying autonomous general-relativity theorem-proving or gravitational-wave agent study was established in this bounded search. Generic automatic code generation and numerical-relativity solvers were not counted as agent studies.",
+      "sources": [
+        {
+          "label": "cmbagent",
+          "url": "https://arxiv.org/abs/2507.07257v2"
+        },
+        {
+          "label": "Branes with Brains",
+          "url": "https://arxiv.org/abs/1903.11616v1"
+        },
+        {
+          "label": "Generative sampling of string vacua",
+          "url": "https://arxiv.org/abs/2509.16029v2"
+        }
+      ],
+      "checked": "2026-12-09"
+    },
+    {
+      "subject": "Publication metadata",
+      "queries": [
+        "site.iopscience.iop.org \"Sampling String Vacua Using Generative Models\"",
+        "site.link.springer.com \"Branes with Brains\"",
+        "site.journals.aps.org \"Conformal Bootstrap with Reinforcement Learning\""
+      ],
+      "outcome": "Publication labels use checked arXiv journal references or journal DOI links and publisher records. cmbagent is labeled workshop contribution from its arXiv acceptance note. Preprint labels mean the checked record did not establish journal publication; they are not exhaustive publication-status audits.",
+      "sources": [
+        {
+          "label": "Conformal-bootstrap publisher record",
+          "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.105.025018"
+        },
+        {
+          "label": "String-vacua publisher issue",
+          "url": "https://iopscience.iop.org/issue/2632-2153/7/1"
+        }
+      ],
+      "checked": "2026-12-09"
+    }
+  ]
+}

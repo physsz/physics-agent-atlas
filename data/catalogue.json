@@ -1,0 +1,1983 @@
+[
+  {
+    "id": "phido",
+    "name": "PhIDO",
+    "subjects": [
+      "General physics",
+      "Tools & benchmarks"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "A multi-agent framework translates natural-language photonic integrated-circuit requests into layout masks, evaluated on designs from individual devices to larger circuits.",
+    "limits": "Mask-generation success is a computational design result. Fabrication and measured optical or quantum-processor performance are outside the reported benchmark.",
+    "sources": [
+      {
+        "label": "AI Agents for Photonic Integrated Circuit Design Automation",
+        "url": "https://arxiv.org/abs/2508.14123"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Ankita Sharma and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "physagent-han",
+    "name": "PhysAgent — physics data analysis",
+    "subjects": [
+      "General physics",
+      "Chemical physics",
+      "Fluid mechanics"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Coordinates mentor, student and leader roles for physical-law recovery from controlled data, electronic-structure calculations and selected flow simulations.",
+    "limits": "Proof of concept with human refinement. The published account frames Kepler and Newton examples as recovery of known relations, not new fundamental laws. Distinct from unrelated graphics projects sharing the name.",
+    "sources": [
+      {
+        "label": "PhysAgent — physics data analysis — primary source",
+        "url": "https://cpb.iphy.ac.cn/article/doi/10.1088/1674-1056/aeb900"
+      }
+    ],
+    "credit": "X.-Q. Han et al.",
+    "publicationStatus": "Accepted manuscript",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "sciexplorer",
+    "name": "SciExplorer",
+    "subjects": [
+      "General physics",
+      "Many-body physics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Uses code execution and iterative numerical experiments to infer equations of motion and quantum Hamiltonians in initially hidden model systems.",
+    "limits": "Tests concern selected dynamical, wave and many-body models. Recovery of a model from its simulator is not discovery of a new law of nature.",
+    "sources": [
+      {
+        "label": "SciExplorer — primary source",
+        "url": "https://arxiv.org/abs/2509.24978"
+      },
+      {
+        "label": "Reviewed version v6",
+        "url": "https://arxiv.org/abs/2509.24978v6"
+      }
+    ],
+    "credit": "M. Nägele and F. Marquardt",
+    "publicationStatus": "Published paper",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "ai-feynman",
+    "name": "AI Feynman",
+    "subjects": [
+      "General physics"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Other ML",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "Combines neural fitting and physics-inspired decomposition to recover symbolic expressions from numerical data.",
+    "limits": "A symbolic-regression comparator, not an LLM agent. The equation benchmark uses controlled functions; success does not establish causal discovery or general robustness to experimental noise.",
+    "sources": [
+      {
+        "label": "AI Feynman — primary source",
+        "url": "https://arxiv.org/abs/1905.11481"
+      },
+      {
+        "label": "Reviewed version v2",
+        "url": "https://arxiv.org/abs/1905.11481v2"
+      }
+    ],
+    "credit": "S.-M. Udrescu and M. Tegmark",
+    "publicationStatus": "Published paper",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "frontierphysics",
+    "name": "FrontierPhysics",
+    "subjects": [
+      "General physics",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Infrastructure",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "Assesses extended physics research workflows using physicist-authored tasks, deterministic verifiers and expert-authored rubrics.",
+    "limits": "The authors’ research-quality rubric is a benchmark score, not journal acceptance or independent replication. Agent configurations and rollouts must be kept distinct when interpreting aggregate results.",
+    "sources": [
+      {
+        "label": "FrontierPhysics — primary source",
+        "url": "https://arxiv.org/abs/2611.06910"
+      },
+      {
+        "label": "Reviewed version v1",
+        "url": "https://arxiv.org/abs/2611.06910v1"
+      }
+    ],
+    "credit": "B. You et al.",
+    "publicationStatus": "Preprint",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "physclosurebench",
+    "name": "PhysClosureBench",
+    "subjects": [
+      "General physics",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Infrastructure",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "Evaluates whether agents assemble sufficient evidence to resolve research goals in strong-field, attosecond and neighboring physics, beyond completing isolated subtasks.",
+    "limits": "Research closure is defined by task-specific evidence requirements and rubrics. It is not formal verification, and success within these tasks does not establish reliability throughout physics.",
+    "sources": [
+      {
+        "label": "PhysClosureBench — primary source",
+        "url": "https://arxiv.org/abs/2610.21767"
+      },
+      {
+        "label": "Reviewed version v1",
+        "url": "https://arxiv.org/abs/2610.21767v1"
+      }
+    ],
+    "credit": "Y. Mao et al.",
+    "publicationStatus": "Preprint",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "physgym",
+    "name": "PhysGym",
+    "subjects": [
+      "General physics",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Infrastructure",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Provides interactive simulated environments in which agents probe systems and infer physical laws under controlled amounts of prior knowledge.",
+    "limits": "A benchmark environment, not a deployed physicist. Performance depends on the permitted observations, prior information and model family; it does not establish discovery from unrestricted laboratory data.",
+    "sources": [
+      {
+        "label": "PhysGym — primary source",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/42abcf9dffa48ca44fea1c497539a914-Abstract-Datasets_and_Benchmarks_Track.html"
+      }
+    ],
+    "credit": "Y. Chen, P. Piękos, M. Ostaszewski, F. Laakom and J. Schmidhuber",
+    "publicationStatus": "Published paper",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "scicode",
+    "name": "SciCode",
+    "subjects": [
+      "General physics",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Infrastructure",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "Tests scientific code generation through scientist-written research problems and subproblems across physics, chemistry and other natural sciences.",
+    "limits": "Program tests assess the specified tasks. They do not measure autonomous discovery of research questions or validate a full experimental investigation; results depend on background information supplied.",
+    "sources": [
+      {
+        "label": "SciCode — primary source",
+        "url": "https://arxiv.org/abs/2407.13168"
+      },
+      {
+        "label": "Reviewed version v1",
+        "url": "https://arxiv.org/abs/2407.13168v1"
+      }
+    ],
+    "credit": "M. Tian et al.",
+    "publicationStatus": "Published paper",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "mapping-topological-codes-to-hardware",
+    "name": "Agentic mapping of topological codes to hardware models",
+    "subjects": [
+      "Error correction",
+      "Quantum mechanics & information"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Formal verification",
+      "Simulation"
+    ],
+    "summary": "An AI-assisted workflow develops device parameters, simulations and Lean proofs for an eight-qubit toric-code model. The certificate bounds unwanted interactions and relates an effective Hamiltonian’s low-energy subspace to the intended code space.",
+    "limits": "The proof concerns a stated effective model and error budget, not a physical hardware run. Humans set and audit the scientific contract; model fidelity and physical assumptions remain external to Lean.",
+    "credit": "Arpit Arora, Adam Holmes, Krysta M. Svore and Taylor L. Patti",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Full paper, arXiv v1",
+        "url": "https://arxiv.org/html/2611.03329v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Seed"
+  },
+  {
+    "id": "autonomous-nv-sensing",
+    "name": "Autonomous NV sensing",
+    "subjects": [
+      "Quantum mechanics & information"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "An LLM agent selects a diamond spin sensor, calibrates its resonance, performs Ramsey measurements, and chooses a follow-up pulse sequence to investigate a weak spectral feature.",
+    "limits": "The possible carbon-13 interpretation remains tentative. Offline reasoning benchmarks are separate from hardware execution; deterministic software controls the instruments.",
+    "sources": [
+      {
+        "label": "Agentic AI for Scientific Reasoning in Autonomous Quantum Sensing Experiments",
+        "url": "https://arxiv.org/abs/2607.25145"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Takuya Isogawa and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "hera",
+    "name": "HERA",
+    "subjects": [
+      "Many-body physics",
+      "Quantum mechanics & information"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A laboratory agent plans cryogenic transport measurements using curated protocols and literature. In a blinded comparison, its stacking-order conclusions for two graphene devices agreed with an expert's sealed conclusions.",
+    "limits": "The device trial is small and depends on task-specific laboratory knowledge. The authors used expert protocol development when extending the agent to another material system.",
+    "sources": [
+      {
+        "label": "HERA: Assessing an Autonomous Agent for Quantum Device Measurement",
+        "url": "https://arxiv.org/abs/2610.39074"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Zachary W. Gomez and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "k-agents",
+    "name": "k-agents",
+    "subjects": [
+      "Quantum mechanics & information"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "Laboratory knowledge agents translate human instructions into experiments, inspect results, and coordinate follow-up steps. Demonstrations include single- and two-qubit gate calibration and generation and tomography of a three-qubit GHZ state.",
+    "limits": "The framework uses expert-supplied laboratory knowledge and high-level instructions. Its reported experiments demonstrate bounded laboratory automation rather than independent selection of a new research programme.",
+    "sources": [
+      {
+        "label": "Automating quantum computing laboratory experiments with an agent-based AI framework",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546452/"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Seed",
+    "credit": "Shuxiang Cao, Zijian Zhang, and collaborators",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "llm-assisted-qubit-experiments",
+    "name": "LLM-assisted superconducting-qubit experiments",
+    "subjects": [
+      "Quantum mechanics & information"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "An LLM generates and invokes instrument tools from documentation, demonstrated through resonator characterization and reproduction of a published quantum-nondemolition characterization protocol.",
+    "limits": "The demonstrations use instrument knowledge and existing experimental procedures. They establish flexible implementation of selected protocols, not open-ended discovery or general hardware autonomy.",
+    "sources": [
+      {
+        "label": "Large Language Model-Assisted Superconducting Qubit Experiments",
+        "url": "https://arxiv.org/abs/2603.08801"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Shiheng Li and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "native-artiq-control",
+    "name": "LLM-written native ARTIQ control",
+    "subjects": [
+      "Quantum mechanics & information"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "An agent writes native trapped-ion experiment code, builds a calibration stack on co-trapped calcium and calcium-hydroxide ions, and—with targeted operator guidance—closes a magnetic-field stabilization loop.",
+    "limits": "Every hardware call requires bounded simulation-based or human authorization. Tests on a separate ytterbium platform establish interface portability, not replication of the entire experimental stack.",
+    "sources": [
+      {
+        "label": "A hardware-safety-gated system for LLM-written native ARTIQ control code on a trapped-ion platform",
+        "url": "https://arxiv.org/abs/2606.27231"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Duanyang Wang and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "qora",
+    "name": "QORA",
+    "subjects": [
+      "Quantum mechanics & information",
+      "Many-body physics"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A multi-agent framework combines reasoning, calibration, and control to discover dynamical-decoupling sequences. Experiments on a dense spin-1 diamond ensemble report improved coherence relative to the specified human-designed reference sequence.",
+    "limits": "The comparison is specific to the tested spin ensemble and reference protocol. Human researchers performed the subsequent subsequence analysis explaining the observed error-suppression structure.",
+    "sources": [
+      {
+        "label": "AI Scientist Discovered Robust Quantum Control",
+        "url": "https://arxiv.org/abs/2611.21765"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Jiahao Yan and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "tnlean-autoformalization",
+    "name": "Tensor-network autoformalization / TNLean",
+    "credit": "Sirui Lu, Erickson Tjoa & J. Ignacio Cirac",
+    "subjects": [
+      "Many-body physics",
+      "Quantum mechanics & information"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Formal verification"
+    ],
+    "summary": "Specialized LLM agents formalize the fundamental theorem of matrix-product states using a mathematical blueprint and periodic human review. The work produces tensor-network and quantum-information libraries and extends toward one-dimensional symmetry-protected topological phases.",
+    "limits": "The authors identify preserving mathematical intent as a central difficulty. Human review remains part of the workflow. This survey reports the formalization claim without independently building the library or auditing its logical assumptions.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2607.07857v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "vibe-calibration",
+    "name": "Vibe Calibration",
+    "subjects": [
+      "Quantum mechanics & information"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A language agent orchestrates reusable, expert-derived measurement skills for single-qubit bring-up on a superconducting processor, with reported hardware calibration and a comparison against expert results.",
+    "limits": "The workflow includes human knowledge distillation and model fine-tuning. Its headline timing compares successful calibration of a subset against manual work on the full processor; it is not an equal-coverage speed comparison.",
+    "sources": [
+      {
+        "label": "Vibe Calibration: Autonomous Bring-up of a 112-Qubit Superconducting Quantum Processor by a Skill-Orchestrating Language Agent",
+        "url": "https://arxiv.org/abs/2606.22376"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Huikai Xu and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "vf-qctrl",
+    "name": "VibeFn-QCtrl",
+    "subjects": [
+      "Quantum mechanics & information",
+      "Tools & benchmarks"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "An LLM proposes compact analytic control functions while a numerical optimizer refines coefficients through iterative feedback. QCtrl-Bench evaluates the method across closed and open, noiseless and noisy quantum dynamics.",
+    "limits": "The revised paper uses the name VibeFn-QCtrl. Results are numerical quantum-control benchmarks and do not by themselves establish pulse performance on physical hardware.",
+    "sources": [
+      {
+        "label": "Designing Quantum Control Protocols via Vibe-Function Reasoning with Large Language Models, v2",
+        "url": "https://arxiv.org/abs/2605.26021v2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Yusheng Zhao and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "photonic-experiment-meta-design",
+    "name": "Quantum experiment meta-design",
+    "subjects": [
+      "Quantum mechanics & information",
+      "Many-body physics"
+    ],
+    "kind": "Generative model",
+    "method": "Generative model",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "A trained transformer generates Python programs describing scalable families of optical experiments, including constructions for entangled states related to many-body physics.",
+    "limits": "This is specialized generative modeling, not a general laboratory agent. Some generated programs match initial examples but extrapolate incorrectly; proposed setups were evaluated computationally.",
+    "sources": [
+      {
+        "label": "Meta-designing quantum experiments with language models",
+        "url": "https://www.nature.com/articles/s42256-025-01153-0"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Seed",
+    "credit": "Sören Arlt and collaborators",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "autonomous-spin-qubit-tuning",
+    "name": "Autonomous spin-qubit tuning",
+    "subjects": [
+      "Quantum mechanics & information"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Other ML",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "Deep learning, computer vision, and Bayesian optimization tune a germanium–silicon nanowire device from grounded electrodes to observed Rabi oscillations.",
+    "limits": "This is specialized non-LLM automation. Demonstration on this device does not establish equally autonomous tuning across all semiconductor architectures.",
+    "sources": [
+      {
+        "label": "Fully autonomous tuning of a spin qubit, published article",
+        "url": "https://www.nature.com/articles/s41928-025-01562-4"
+      },
+      {
+        "label": "Author preprint",
+        "url": "https://arxiv.org/abs/2402.03931"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Jonas Schuff and collaborators",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "qis-cluster-tool",
+    "name": "Berkeley Lab QIS cluster tool",
+    "subjects": [
+      "Chemical physics",
+      "Quantum mechanics & information",
+      "Tools & benchmarks"
+    ],
+    "kind": "Tool",
+    "method": "Infrastructure",
+    "evidence": [
+      "Documentation"
+    ],
+    "summary": "Robotic wafer handling links thin-film growth and characterization stations under vacuum for research on quantum-component materials.",
+    "limits": "This is physical fabrication and metrology infrastructure. The official account describes datasets for future AI development, not a demonstrated LLM scientist directing the complete process.",
+    "sources": [
+      {
+        "label": "Berkeley Lab: A ‘Robot Pizza Chef’ Serving Up Better Quantum Computers",
+        "url": "https://newscenter.lbl.gov/2026/02/11/a-robot-pizza-chef-serving-up-better-quantum-computers/"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Official documentation",
+    "origin": "Seed",
+    "credit": "Lawrence Berkeley National Laboratory / Molecular Foundry",
+    "publicationStatus": "Official documentation"
+  },
+  {
+    "id": "squadds",
+    "name": "SQuADDS",
+    "subjects": [
+      "Quantum mechanics & information",
+      "Tools & benchmarks"
+    ],
+    "kind": "Tool",
+    "method": "Infrastructure",
+    "evidence": [
+      "Documentation"
+    ],
+    "summary": "A superconducting-device design database and workflow with an agent-accessible interface for searching target circuit parameters, interpolating geometries, and generating design code.",
+    "limits": "Measured devices validate parts of the underlying database. The agent interface is not itself evidence of a completed autonomous design–fabrication–cryogenic measurement loop.",
+    "sources": [
+      {
+        "label": "Official release notes and MCP interface",
+        "url": "https://lfl-lab.github.io/SQuADDS/source/release_notes.html"
+      },
+      {
+        "label": "SQuADDS: A validated design database and simulation workflow for superconducting qubit design",
+        "url": "https://arxiv.org/abs/2312.13483"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Official documentation",
+    "origin": "Seed",
+    "credit": "Sadman Shanto and collaborators; Levenson-Falk Laboratory",
+    "publicationStatus": "Official documentation"
+  },
+  {
+    "id": "fault-tolerant-circuit-discovery",
+    "name": "Agentic discovery of fault-tolerant quantum circuits",
+    "subjects": [
+      "Error correction"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Exact checks"
+    ],
+    "summary": "An LLM evolves Python programs producing Clifford circuits for encoded-state preparation, logical gates and code switching or growth. An exhaustive verifier tests the specified fault patterns and fault-tolerance criterion.",
+    "limits": "The check covers the declared gate set, fault model and fault order. It is not a proof of resilience to arbitrary physical noise, nor a proof-assistant certificate.",
+    "credit": "Aritra Lahiri and Florian Marquardt",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Full paper, arXiv v2",
+        "url": "https://arxiv.org/html/2611.18504v2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Seed"
+  },
+  {
+    "id": "bivariate-bicycle-code-discovery",
+    "name": "LLM-guided bivariate bicycle code discovery",
+    "subjects": [
+      "Error correction"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Exact checks",
+      "Computational benchmark"
+    ],
+    "summary": "An LLM-guided evolutionary search changes programs that construct quantum error-correcting codes. The authors screen candidates using rank checks, distance analysis, graph deduplication and equivalence tests.",
+    "limits": "Distance status varies across candidates: some values are certified, while others are upper bounds. This is a computational code search, not a demonstration of error correction on a processor.",
+    "credit": "Juan Cruz-Benito, Andrew W. Cross, David Kremer and Ismael Faro",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Paper, arXiv v1",
+        "url": "https://arxiv.org/abs/2606.02418v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "omniqec",
+    "name": "OmniQEC",
+    "subjects": [
+      "Error correction"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Simulation",
+      "Computational benchmark"
+    ],
+    "summary": "An LLM orchestrator coordinates code construction, screening, syndrome-extraction synthesis and decoder evaluation. A cheap code-level search feeds a slower circuit-level loop that compares candidate implementations under physical-qubit budgets.",
+    "limits": "Reported improvements are simulated and depend on circuit noise, decoder, connectivity and qubit accounting. They do not demonstrate a logical advantage on experimental hardware.",
+    "credit": "Ge Yan and collaborators",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Paper, arXiv v1",
+        "url": "https://arxiv.org/abs/2607.25865v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "structured-concept-evolution",
+    "name": "Structured concept evolution of quantum LDPC codes",
+    "subjects": [
+      "Error correction"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Exact checks",
+      "Simulation"
+    ],
+    "summary": "The LLM evolves algebraic code concepts and the programs realizing them. The revised study optimizes either a code-parameter objective or circuit-level logical error rates, with exact distance certification for leading constructions.",
+    "limits": "Version 2 adds circuit-level optimization; the earlier code-capacity-only description is outdated. Logical-error comparisons depend on the chosen noise model and decoder. Search results do not establish global optimality.",
+    "credit": "Zidu Liu and Florian Marquardt",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Revised paper, arXiv v2",
+        "url": "https://arxiv.org/abs/2606.24808v2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "alphaqubit",
+    "name": "AlphaQubit",
+    "subjects": [
+      "Error correction"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Other ML",
+    "evidence": [
+      "Lab experiment",
+      "Simulation"
+    ],
+    "summary": "A recurrent neural decoder learns to infer logical errors from syndrome histories. The authors evaluate it on recorded Sycamore processor data and on simulations at larger surface-code distances.",
+    "limits": "This is a specialized learned decoder, not an LLM research agent. The original study’s experimental evidence uses recorded processor data; it does not establish real-time closed-loop decoding.",
+    "credit": "Johannes Bausch and collaborators; Google DeepMind and Google Quantum AI",
+    "publicationStatus": "Published paper",
+    "sources": [
+      {
+        "label": "Nature paper, 2024",
+        "url": "https://www.nature.com/articles/s41586-024-08148-8"
+      },
+      {
+        "label": "Official research account",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "alphaqubit-2",
+    "name": "AlphaQubit 2",
+    "subjects": [
+      "Error correction"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Other ML",
+    "evidence": [
+      "Simulation",
+      "Computational benchmark"
+    ],
+    "summary": "A scalable neural decoder extends learned decoding to surface and color codes. The authors report decoding latency below a microsecond per cycle on commercial accelerators for selected code sizes.",
+    "limits": "Accelerator timing is distinct from a demonstrated live quantum-processor feedback loop. Accuracy and throughput are tied to the evaluated code sizes, noise assumptions and accelerator configuration.",
+    "credit": "Andrew W. Senior and collaborators",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Revised paper, arXiv v2",
+        "url": "https://arxiv.org/abs/2512.07737v2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "rl-control-of-qec",
+    "name": "Reinforcement learning control of quantum error correction",
+    "subjects": [
+      "Error correction"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Reinforcement learning",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A reinforcement-learning controller uses error-detection events as a feedback signal to adjust physical controls during quantum error correction. The Willow experiment reports improved logical stability against deliberately injected drift.",
+    "limits": "This is physical feedback control, distinct from syndrome decoding. The reported benefit is tied to the tested processor, codes and drift conditions, rather than a universal logical-error reduction.",
+    "credit": "Cameron Maxfield and collaborators; Google Quantum AI",
+    "publicationStatus": "Published paper",
+    "sources": [
+      {
+        "label": "Official publication and abstract",
+        "url": "https://research.google/pubs/reinforcement-learning-control-of-quantum-error-correction/"
+      },
+      {
+        "label": "Nature paper, 2026",
+        "url": "https://www.nature.com/articles/s41586-026-10759-2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "rl-surface-code-optimization",
+    "name": "Reinforcement learning optimization of surface codes",
+    "subjects": [
+      "Error correction"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Reinforcement learning",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "A reinforcement-learning agent modifies surface-code layouts to improve quantum-memory performance under specified noise. Simulated studies examine resource constraints, different noise models and transfer to new settings.",
+    "limits": "The study optimizes within a chosen code family and simulated setting, including flexible connectivity assumptions. It is an early non-LLM comparator, not a physical quantum-memory experiment.",
+    "credit": "Hendrik Poulsen Nautrup, Nicolas Delfosse, Vedran Dunjko, Hans J. Briegel and Nicolai Friis",
+    "publicationStatus": "Published paper",
+    "sources": [
+      {
+        "label": "Quantum journal paper, 2019",
+        "url": "https://quantum-journal.org/papers/q-2019-12-16-215/"
+      },
+      {
+        "label": "Primary preprint",
+        "url": "https://arxiv.org/abs/1812.08451"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "qldpc-challenge",
+    "name": "QEC Challenge",
+    "subjects": [
+      "Error correction",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Infrastructure",
+    "evidence": [
+      "Computational benchmark",
+      "Documentation"
+    ],
+    "summary": "Unitary Foundation’s public challenge compares code submissions with explicit parity checks, code parameters and provenance. Automated validation includes searches that can refute claimed distances, alongside tiers for circuit and measured-error performance.",
+    "limits": "Finding a low-weight logical operator establishes a distance upper bound. A search that finds none does not, by itself, certify the claimed lower bound. The challenge is evaluation infrastructure, not an agent.",
+    "credit": "Unitary Foundation; announcement by Farrokh Labib",
+    "publicationStatus": "Official documentation",
+    "sources": [
+      {
+        "label": "Official challenge announcement",
+        "url": "https://unitary.foundation/posts/2026_qec_challenge/"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Official documentation",
+    "origin": "Seed"
+  },
+  {
+    "id": "aaronson-ambainis-conjecture",
+    "name": "AI-assisted Aaronson–Ambainis proof",
+    "credit": "David Turturean / PSI; exposition by Guy Blanc et al.",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Formal verification"
+    ],
+    "summary": "Turturean reports a proof of the Aaronson–Ambainis conjecture with Lean materials. An independent exposition attributes discovery to a PSI research system and a non-public Anthropic model; the result concerns classical approximation of quantum query acceptance on most inputs.",
+    "limits": "This is a query-model statement with an input-distribution qualification, not a proof that classical and quantum computation coincide. The survey did not check the Lean artifact; the non-public model limits reproduction of the discovery workflow.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2611.09773v1"
+      },
+      {
+        "label": "Independent exposition and account of AI assistance",
+        "url": "https://arxiv.org/abs/2611.11626v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "automated-circuit-optimization",
+    "name": "Automating quantum circuit optimization with AI agents",
+    "subjects": [
+      "Quantum algorithms",
+      "Many-body physics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Exact checks",
+      "Computational benchmark"
+    ],
+    "summary": "Agents optimize fermion-to-qubit encodings, Hamiltonian layouts and unitary synthesis against problem-specific exact verifiers. Each verifier is developed with a researcher, tested on known cases and frozen before the optimization search.",
+    "limits": "Correctness is relative to the verifier and task formulation. Lower objective values in selected benchmarks do not establish a universal compiler improvement or global optimum.",
+    "credit": "Marcos Crichigno and Steve Flammia",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Paper, arXiv v1",
+        "url": "https://arxiv.org/abs/2610.31352v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "formally-verified-quantum-programs",
+    "name": "Formally verified quantum program discovery",
+    "credit": "Sergey Shirobokov et al.",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Formal verification"
+    ],
+    "summary": "The authors report teams of Gemini agents synthesizing quantum programs against Lean specifications and checking correctness and modeled cost. Applications include arithmetic, parallel search and simulation primitives relevant to fusion and chemistry.",
+    "limits": "Formal verification and resource reductions are author-reported and depend on the specifications and cost model. This survey did not run the proof checker or audit axioms. Improvements over quantum baselines do not demonstrate hardware or classical advantage.",
+    "sources": [
+      {
+        "label": "Primary paper (v3)",
+        "url": "https://arxiv.org/abs/2611.09822v3"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "resource-efficient-quantum-circuits",
+    "name": "LLM discovery of resource-efficient quantum circuits",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "An evolutionary LLM search proposes reversible circuit designs while independent task evaluators score and check candidates. The authors report reduced resource counts across several arithmetic, simulation and optimization primitives.",
+    "limits": "The reported costs are circuit resources such as Toffoli gates and qubits, not measured end-to-end hardware speedups. Results depend on task-specific evaluators and do not prove global optimality.",
+    "credit": "Andi Gu, Alek H. Kemeny, Susanne F. Yelin and Mikhail D. Lukin",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Paper, arXiv v1",
+        "url": "https://arxiv.org/abs/2610.22367v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "protocol-guided-quantum-programs",
+    "name": "Protocol-guided quantum program synthesis",
+    "credit": "Ming-Kang Ho & Tai-Yue Li",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "Written interface and quantum-semantic protocols guide Qiskit generation, evaluator-based repair and deployment. Matched experiments cover molecular energy estimation, optimization and quantum kernels, with additional IBM quantum-processor trials.",
+    "limits": "Evaluator completion is not equivalent to useful scientific output: semantic review found uninformative rank-one kernels. Findings apply to the tested models, tasks and generation-and-selection pipeline.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2609.20258v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "qagent",
+    "name": "QAgent",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Computational benchmark",
+      "Simulation"
+    ],
+    "summary": "QAgent combines planning, retrieval, code synthesis, review and repair to generate OpenQASM programs. A calibration component incorporates backend constraint files; evaluations cover quantum kernels, composed tasks and simulated frequency drift.",
+    "limits": "The calibration evaluation explicitly simulates detuning. It should not be presented as a physical feedback-control experiment. Functional performance is measured on the selected kernels and composition tasks.",
+    "credit": "Zhenxiao Fu, Lei Jiang, Yilun Xu, Gang Huang and Fan Chen",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Full paper, arXiv v2",
+        "url": "https://arxiv.org/html/2508.20134v2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Seed"
+  },
+  {
+    "id": "qubrio",
+    "name": "Qubrio",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Simulation",
+      "Computational benchmark"
+    ],
+    "summary": "Placement, routing and optimization agents collaborate on neutral-atom compilation using deterministic checks and simulator feedback. The authors report coordinated atom-shuttling strategies that can also be incorporated into an existing compiler.",
+    "limits": "Runtime and fidelity comparisons use a neutral-atom hardware simulator and its assumed parameters. They are not measurements from executing the generated schedules on a quantum processor.",
+    "credit": "Jixuan Ruan and collaborators",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Full paper, arXiv v1",
+        "url": "https://arxiv.org/html/2611.02269v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Seed"
+  },
+  {
+    "id": "sqd-agent",
+    "name": "SQD-Agent",
+    "credit": "Kislaya Tiwari & Anupama Ray",
+    "subjects": [
+      "Quantum algorithms",
+      "Chemical physics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "An LLM agent translates chemistry requests into sample-based quantum diagonalization workflows, coordinating classical solvers and quantum backends. The authors report profiling, convergence monitoring, error mitigation and experiments on real quantum hardware.",
+    "limits": "The reported scope is workflow orchestration for quantum chemistry. Hardware execution and workflow efficiency are distinct from a demonstrated quantum advantage; experimental results were not independently reproduced for this survey.",
+    "sources": [
+      {
+        "label": "Primary paper (v2)",
+        "url": "https://arxiv.org/abs/2609.39302v2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "variational-circuit-design",
+    "name": "Variational circuit design",
+    "credit": "Kenya Sakka, Wataru Mizukami & Kosuke Mitarai",
+    "subjects": [
+      "Quantum algorithms",
+      "Chemical physics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "An LLM workflow combines literature search, circuit generation, critique, execution and review. It designs quantum feature maps for classification and trial circuits for molecular ground-state calculations under explicit design constraints.",
+    "limits": "Results concern selected classification and molecular benchmarks. Comparisons with particular circuits or a classical kernel do not establish general quantum advantage. Seven workflow components do not by themselves establish seven independent agents.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2606.13380v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "gpt-qe",
+    "name": "GPT-QE / generative quantum eigensolver",
+    "credit": "Kouhei Nakaji et al.",
+    "subjects": [
+      "Quantum algorithms",
+      "Chemical physics"
+    ],
+    "kind": "Generative model",
+    "method": "Generative model",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A transformer generates quantum circuits and is optimized using energy evaluations for electronic-structure ground states. The revised paper reports molecular proof-of-concept studies and a demonstration on real quantum hardware.",
+    "limits": "This is a specialized generative circuit model. The authors explicitly distinguish GQE from the variational quantum algorithm paradigm; it is not a general tool-using language agent. Hardware demonstrations do not establish general computational advantage.",
+    "sources": [
+      {
+        "label": "Primary paper (v2)",
+        "url": "https://arxiv.org/abs/2401.09253v2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "qiskit-code-assistant",
+    "name": "Qiskit Code Assistant",
+    "subjects": [
+      "Quantum algorithms",
+      "Tools & benchmarks"
+    ],
+    "kind": "Generative model",
+    "method": "Generative model",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "IBM specializes a code language model for Qiskit and evaluates quantum-program generation with a task benchmark. The assistant supplies code suggestions within a developer workflow.",
+    "limits": "Code generation alone is not an autonomous scientific research loop. Correctness depends on the generated program, the evaluator and the relevant SDK version; a suggestion is not a certificate.",
+    "credit": "Nicolas Dupuis and collaborators; IBM",
+    "publicationStatus": "Published paper",
+    "sources": [
+      {
+        "label": "IBM Research publication, LAD 2024",
+        "url": "https://research.ibm.com/publications/qiskit-code-assistant-training-llms-for-generating-quantum-computing-code"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "alphatensor-quantum",
+    "name": "AlphaTensor-Quantum",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Reinforcement learning",
+    "evidence": [
+      "Computational benchmark",
+      "Exact checks"
+    ],
+    "summary": "Deep reinforcement learning searches tensor decompositions and circuit gadgets that reduce T-gate counts. The authors report improved arithmetic circuits and recover a finite-field multiplication structure with Karatsuba-like scaling.",
+    "limits": "The objective measures a particular fault-tolerant resource model, not all hardware costs. Some small-instance optima are checked with a theorem prover; this does not establish global optimality for every reported circuit.",
+    "credit": "Francisco J. R. Ruiz, Tuomas Laakkonen and collaborators; Google DeepMind, Quantinuum and University of Amsterdam",
+    "publicationStatus": "Published paper",
+    "sources": [
+      {
+        "label": "Nature Machine Intelligence paper, 2025",
+        "url": "https://www.nature.com/articles/s42256-025-01001-1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Seed"
+  },
+  {
+    "id": "quantum-agents-for-algorithmic-discovery",
+    "name": "Quantum agents for algorithmic discovery",
+    "credit": "Iordanis Kerenidis & El-Amine Cherrat",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Reinforcement learning",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Episodic reinforcement-learning agents rediscover quantum Fourier-transform circuits, Grover search and strategies for coin-flipping and nonlocal games by interacting with task-specific environments and rewards.",
+    "limits": "These are specialized reinforcement-learning agents, not language-model agents. Recovery of known structures in constrained tasks does not by itself establish a novel quantum advantage.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2510.08159v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "qbuglm",
+    "name": "QBugLM",
+    "subjects": [
+      "Quantum algorithms",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Simulation",
+      "Computational benchmark"
+    ],
+    "summary": "An agentic benchmarking framework injects, detects and repairs bugs in OpenQASM 3 programs. Simulation-based validation supports a case study comparing language models and repair attempts.",
+    "limits": "This is a debugging benchmark with an agent workflow, not evidence of new physics. Reported repair success depends on the injected bug distribution, test programs and available validation.",
+    "credit": "An B. B. Pham, Hoa T. Nguyen and Muhammad Usman",
+    "publicationStatus": "Published paper",
+    "sources": [
+      {
+        "label": "Paper and IEEE QSW 2026 publication metadata",
+        "url": "https://arxiv.org/abs/2606.07314v1"
+      },
+      {
+        "label": "Published paper DOI",
+        "url": "https://doi.org/10.1109/QSW72780.2026.00028"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "qcircuitbench",
+    "name": "QCircuitBench",
+    "subjects": [
+      "Quantum algorithms",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Infrastructure",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "QCircuitBench evaluates quantum-circuit code generation across three suites containing 25 algorithms. Parameterized examples and automated validation support systematic comparisons among language models.",
+    "limits": "Parameterized data points are test instances, not distinct scientific discoveries. Passing the benchmark does not imply general correctness, and evaluator behavior needs its own validation.",
+    "credit": "Rui Yang, Ziruo Wang, Yuntian Gu, Yitao Liang and Tongyang Li",
+    "publicationStatus": "Published paper",
+    "sources": [
+      {
+        "label": "NeurIPS 2025 proceedings",
+        "url": "https://proceedings.nips.cc/paper_files/paper/2025/hash/3e343c7fa87656d7e88e9a83cb2a5d10-Abstract-Datasets_and_Benchmarks_Track.html"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "quantum-code-evaluator-audit",
+    "name": "Quantum-code evaluator audit and QuantumBenchEval",
+    "subjects": [
+      "Quantum algorithms",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Infrastructure",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "An audit of quantum-code generation evaluations identifies failures such as unexecuted tests, reference leakage and underspecified checks. The study also introduces QuantumBenchEval to examine model performance with a revised evaluation design.",
+    "limits": "The audit concerns the particular benchmark suites and versions examined. Its findings should not be attributed indiscriminately to every quantum benchmark or interpreted as a universal ranking of models.",
+    "credit": "Ethan Seefried and collaborators",
+    "publicationStatus": "Preprint",
+    "sources": [
+      {
+        "label": "Paper, arXiv v1",
+        "url": "https://arxiv.org/abs/2610.28678v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed"
+  },
+  {
+    "id": "verifiable-quantum-circuit-compilation",
+    "name": "Verifiable quantum circuit compilation competition",
+    "subjects": [
+      "Quantum algorithms",
+      "Tools & benchmarks"
+    ],
+    "kind": "Benchmark",
+    "method": "Infrastructure",
+    "evidence": [
+      "Computational benchmark",
+      "Documentation"
+    ],
+    "summary": "Google Quantum AI’s competition uses the kickmix representation to test structured quantum-circuit optimizations efficiently. Its tasks cover reversible classical logic, diagonal phases and measurement-based uncomputation.",
+    "limits": "Acceptance uses randomized input tests, giving probabilistic confidence rather than an exact equivalence proof. The representation supports a useful circuit subclass, not arbitrary quantum programs. This is a benchmark and verifier interface, not itself an agent.",
+    "credit": "Google Quantum AI; Tanuj Khattar and Ryan Babbush",
+    "publicationStatus": "Official documentation",
+    "sources": [
+      {
+        "label": "Official competition description",
+        "url": "https://opensource.googleblog.com/2026/10/announcing-verifiable-quantum-circuit-compilation-competition-on-kaggle.html"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Official documentation",
+    "origin": "Seed"
+  },
+  {
+    "id": "lean-quantumalg-and-ax-prover",
+    "name": "Lean-QuantumAlg",
+    "credit": "Lei Zhang, Mingrui Jing, Yusheng Zhao, Jiahong Liu & Xin Wang",
+    "subjects": [
+      "Quantum algorithms",
+      "Tools & benchmarks"
+    ],
+    "kind": "Tool",
+    "method": "Infrastructure",
+    "evidence": [
+      "Formal verification"
+    ],
+    "summary": "A Lean framework links correctness, success probability, borrowed-state restoration and quantum and classical resource bounds to one execution contract. The authors demonstrate AI-assisted formalization of quantum algorithms within this framework.",
+    "limits": "Humans must still review whether the specification and execution model express the intended problem. Proof claims are reported from the paper; no independent kernel or axiom audit was performed here.",
+    "sources": [
+      {
+        "label": "Primary paper (v2)",
+        "url": "https://arxiv.org/abs/2610.30216v2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "llm-qubo",
+    "name": "LLM-QUBO",
+    "credit": "Huixiang Zhang, Mahzabeen Emu & Salimur Choudhury",
+    "subjects": [
+      "Quantum algorithms"
+    ],
+    "kind": "Tool",
+    "method": "LLM agent",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "An LLM-based workflow translates natural-language optimization problems into mathematical formulations. Decomposition produces compact quadratic unconstrained binary optimization problems while assigning structured subproblems to classical solvers.",
+    "limits": "Validation uses classical solvers. Quantum-hardware readiness is a proposed application, not demonstrated quantum acceleration. This entry describes a formulation pipeline rather than evidence of open-ended scientific agency.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2509.00099v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "qiskit-mcp-servers",
+    "name": "Qiskit MCP Servers",
+    "subjects": [
+      "Quantum algorithms",
+      "Tools & benchmarks"
+    ],
+    "kind": "Tool",
+    "method": "Infrastructure",
+    "evidence": [
+      "Documentation"
+    ],
+    "summary": "Qiskit’s Model Context Protocol servers expose documented operations for circuit construction, transpilation, documentation retrieval and quantum runtime access. These interfaces let compatible assistants call quantum-computing tools.",
+    "limits": "A callable tool interface is not an agent or a demonstrated discovery result. Available operations, authentication, runtime access and backend support depend on the specific server and deployment.",
+    "credit": "IBM Quantum and Qiskit contributors",
+    "publicationStatus": "Official documentation",
+    "sources": [
+      {
+        "label": "Official Qiskit documentation",
+        "url": "https://quantum.cloud.ibm.com/docs/en/guides/qiskit-mcp-servers"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Official documentation",
+    "origin": "Seed"
+  },
+  {
+    "id": "autonomous-tensor-network-simulation",
+    "name": "Autonomous tensor-network simulation",
+    "credit": "Weitang Li, Jiajun Ren, Lixue Cheng & Cunxi Gong",
+    "subjects": [
+      "Many-body physics",
+      "Chemical physics"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Agents use curated documentation, in-context examples and task decomposition to run tensor-network studies of phase transitions, open quantum dynamics and photochemical reactions. The paper compares single-agent and multi-agent configurations across representative tasks.",
+    "limits": "These are classical numerical simulations of quantum systems, not quantum-processor execution. Reported task success depends on the selected models, documentation and benchmark; numerical approximations still require scientific validation.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2601.10194v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "quanta",
+    "name": "QUANTA",
+    "subjects": [
+      "Many-body physics",
+      "Chemical physics"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "Specialized agents combine literature retrieval, experiment planning, troubleshooting, and interpretation for quantum-materials measurements on a Physical Property Measurement System, demonstrated with TaP transport and Co₂MnGa nonlinear response.",
+    "limits": "A separate deterministic layer validates instrument actions. These material-characterization demonstrations do not establish autonomous fabrication or general performance across arbitrary instruments.",
+    "sources": [
+      {
+        "label": "Autonomous Quantum Measurement with Agentic AI",
+        "url": "https://arxiv.org/abs/2610.38850"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Seed",
+    "credit": "Eunbi Rha and collaborators",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "quantummatterexplorer",
+    "name": "QuantumMatterExplorer",
+    "credit": "Jannes Nys, Andrew Jreissaty & Juan Carrasquilla",
+    "subjects": [
+      "Many-body physics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Given a Hamiltonian and parameter ranges, an LLM agent plans numerical studies and proposes a phase diagram. It adaptively selects observables and scans, cross-checking density-matrix renormalization calculations against exact diagonalization.",
+    "limits": "Candidate phases remain numerical inferences subject to finite-size and convergence analysis. Agreement with a recent reference diagram does not establish absence of training-data exposure or a newly proven phase classification.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2610.32001v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "boltzmann-cluster-updates",
+    "name": "Boltzmann machines discover cluster updates",
+    "credit": "Lei Wang",
+    "subjects": [
+      "Many-body physics"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Generative model",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Physics-informed Boltzmann machines learn latent representations that suggest cluster Monte Carlo updates. Demonstrations use classical Ising models with and without four-spin plaquette interactions.",
+    "limits": "This is specialized generative algorithm construction, not conversational or tool-using language agency. The demonstrations concern particular lattice models and do not guarantee an efficient update scheme for arbitrary many-body systems.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/1702.08586v1"
+      },
+      {
+        "label": "Physical Review E publication",
+        "url": "https://doi.org/10.1103/PhysRevE.96.051301"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "lamet-agent",
+    "name": "LaMET-Agent",
+    "credit": "Jinchen He, Xiangyu Jiang, Fei Yao & Dian-Jun Zhao",
+    "subjects": [
+      "Field theory"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "An LLM agent organizes lattice quantum chromodynamics analyses into an executable pipeline, from correlators and renormalization to matching and extrapolation. Tests reproduce published pion and kaon distribution calculations.",
+    "limits": "The checked release supports collinear quark distributions. Transverse-momentum and gluonic extensions are plans, not demonstrated coverage. Reproducing numerical analyses is distinct from proving a field theory or discovering new experimental physics.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/2609.32225v1"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "conformal-bootstrap-rl",
+    "name": "Conformal bootstrap with reinforcement learning",
+    "credit": "Gergely Kántor, Vasilis Niarchos & Constantinos Papageorgakis",
+    "subjects": [
+      "Field theory"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Reinforcement learning",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "A reinforcement-learning search estimates scaling dimensions and operator-product coefficients by approximately satisfying a truncated crossing equation. Demonstrations recover data for familiar two-dimensional conformal field theories.",
+    "limits": "The search assumes operator content and truncates the equations. Its numerical solutions are not rigorous bootstrap bounds or complete proofs of a conformal field theory. It is a specialized non-LLM comparator.",
+    "sources": [
+      {
+        "label": "Primary paper (v3)",
+        "url": "https://arxiv.org/abs/2108.09330v3"
+      },
+      {
+        "label": "Physical Review D publication",
+        "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.105.025018"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "flow-lattice-monte-carlo",
+    "name": "Generative Monte Carlo for lattice fields",
+    "credit": "M. S. Albergo, G. Kanwar & P. E. Shanahan",
+    "subjects": [
+      "Field theory"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Generative model",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "A flow-based generative model learns proposals for Markov chain Monte Carlo directly from a lattice action. Tests in two-dimensional scalar field theory compare autocorrelation with hybrid Monte Carlo and local Metropolis updates.",
+    "limits": "The learned proposal approximates the desired distribution and is used within a sampling algorithm. Evidence comes from the tested scalar model; this is not an LLM agent or a demonstration covering arbitrary lattice quantum field theories.",
+    "sources": [
+      {
+        "label": "Primary paper (v3)",
+        "url": "https://arxiv.org/abs/1904.12072v3"
+      },
+      {
+        "label": "Physical Review D publication",
+        "url": "https://doi.org/10.1103/PhysRevD.100.034515"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "cmbagent",
+    "name": "cmbagent",
+    "credit": "Licong Xu et al.",
+    "subjects": [
+      "Gravity"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "A planning-and-control system coordinates LLM agents for retrieval, coding, interpretation and critique. A cosmology demonstration infers parameters from supernova data, alongside scientific-task benchmarks.",
+    "limits": "The gravity connection is numerical cosmological inference from existing observations, not a general-relativity theorem proof or a new experiment. The workflow begins from a specified task; performance depends on its tools and models.",
+    "sources": [
+      {
+        "label": "Primary paper (v2)",
+        "url": "https://arxiv.org/abs/2507.07257v2"
+      },
+      {
+        "label": "Project linked by the authors",
+        "url": "https://github.com/CMBAgents/cmbagent"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Workshop contribution"
+  },
+  {
+    "id": "generative-string-vacua",
+    "name": "Generative sampling of string vacua",
+    "credit": "Moritz Walden & Magdalena Larfors",
+    "subjects": [
+      "Gravity"
+    ],
+    "kind": "Generative model",
+    "method": "Generative model",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "A Bayesian flow network generates discrete flux vectors for type IIB string vacua. A conditional transformer targets candidates with selected properties, using numerical checks to assess generated configurations.",
+    "limits": "Generated candidates require constraint checks. The paper uses restricted backgrounds and validity criteria weaker than realistic-vacuum requirements; this is theoretical model sampling, not experimental evidence for quantum gravity or a formal theorem proof.",
+    "sources": [
+      {
+        "label": "Primary paper (v2)",
+        "url": "https://arxiv.org/abs/2509.16029v2"
+      },
+      {
+        "label": "Publisher issue containing the article",
+        "url": "https://iopscience.iop.org/issue/2632-2153/7/1"
+      },
+      {
+        "label": "Paper: scope and numerical validation",
+        "url": "https://arxiv.org/pdf/2509.16029v2#page=3"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "branes-with-brains",
+    "name": "Branes with Brains",
+    "credit": "James Halverson, Brent Nelson & Fabian Ruehle",
+    "subjects": [
+      "Gravity"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Reinforcement learning",
+    "evidence": [
+      "Computational benchmark"
+    ],
+    "summary": "A reinforcement-learning agent searches type IIA string compactifications by modifying intersecting brane configurations. Rewards encourage mathematical consistency and proximity to Standard Model features; comparisons use random-walk search.",
+    "limits": "This is a constrained theoretical-model search relevant to quantum gravity. It neither verifies string theory experimentally nor enumerates all viable vacua, and it is not a language-model agent or a theorem-proving system.",
+    "sources": [
+      {
+        "label": "Primary paper (v1)",
+        "url": "https://arxiv.org/abs/1903.11616v1"
+      },
+      {
+        "label": "Journal of High Energy Physics publication",
+        "url": "https://doi.org/10.1007/JHEP06(2019)003"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "cfd-forge",
+    "name": "CFD Forge",
+    "subjects": [
+      "Fluid mechanics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Pairs an LLM that prepares and diagnoses OpenFOAM cases with deterministic acceptance checks for specified flow classes.",
+    "limits": "Demonstrations cover a nozzle and forward-facing step. A turbulent-cube assessment is retrospective, outside the agent loop; the comparison also varies prompting. Checks only catch faults they were designed to detect.",
+    "sources": [
+      {
+        "label": "CFD Forge — primary source",
+        "url": "https://arxiv.org/abs/2610.14104"
+      },
+      {
+        "label": "Reviewed version v1",
+        "url": "https://arxiv.org/abs/2610.14104v1"
+      }
+    ],
+    "credit": "A. S. Oza, R. F. Johnson and A. Barati Farimani",
+    "publicationStatus": "Preprint",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "chatcfd",
+    "name": "ChatCFD",
+    "subjects": [
+      "Fluid mechanics"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Uses structured solver knowledge, error localization and reflection to automate OpenFOAM cases; evaluates execution and physical fidelity separately.",
+    "limits": "Physical fidelity is the study’s evaluation metric, not a proof of the governing equations or their numerical solution. Cross-paper success rates use different tasks and cannot be directly ranked.",
+    "sources": [
+      {
+        "label": "ChatCFD — primary source",
+        "url": "https://arxiv.org/abs/2506.02019"
+      },
+      {
+        "label": "Reviewed version v3",
+        "url": "https://arxiv.org/abs/2506.02019v3"
+      }
+    ],
+    "credit": "E. Fan et al.",
+    "publicationStatus": "Published paper",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "foam-agent",
+    "name": "Foam-Agent 2.0",
+    "subjects": [
+      "Fluid mechanics"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Coordinates meshing, configuration generation, computing-job submission and visualization for OpenFOAM; exposes workflow functions as callable tools.",
+    "limits": "Reported task success depends on the benchmark, language model and retrieval setup. It is not an independent physical validation or a guarantee for unseen engineering geometries.",
+    "sources": [
+      {
+        "label": "Foam-Agent 2.0 — primary source",
+        "url": "https://arxiv.org/abs/2509.18178"
+      },
+      {
+        "label": "Reviewed version v2",
+        "url": "https://arxiv.org/abs/2509.18178v2"
+      }
+    ],
+    "credit": "L. Yue et al.",
+    "publicationStatus": "Preprint",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "metaopenfoam",
+    "name": "MetaOpenFOAM",
+    "subjects": [
+      "Fluid mechanics"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Retrieves OpenFOAM tutorials and assigns collaborating agents to mesh setup, simulation configuration and iterative error correction from natural-language requests.",
+    "limits": "The original paper evaluates eight simulation tasks. Successful execution on that suite does not establish general physical accuracy; later variants use different tasks and should be compared separately.",
+    "sources": [
+      {
+        "label": "MetaOpenFOAM — primary source",
+        "url": "https://arxiv.org/abs/2407.21320"
+      },
+      {
+        "label": "Reviewed version v2",
+        "url": "https://arxiv.org/abs/2407.21320v2"
+      }
+    ],
+    "credit": "Y. Chen et al.",
+    "publicationStatus": "Preprint",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "openfoamgpt",
+    "name": "OpenFOAMGPT",
+    "subjects": [
+      "Fluid mechanics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Uses retrieval and an iterative correction loop to configure OpenFOAM flow, heat-transfer and turbulence simulations, including changes to boundary conditions and models.",
+    "limits": "Evidence concerns the selected solver scenarios. The authors retain a role for human oversight; runnable input files do not certify boundary conditions, discretization error or applicability of a turbulence model.",
+    "sources": [
+      {
+        "label": "OpenFOAMGPT — primary source",
+        "url": "https://arxiv.org/abs/2501.06327"
+      },
+      {
+        "label": "Reviewed version v1",
+        "url": "https://arxiv.org/abs/2501.06327v1"
+      }
+    ],
+    "credit": "S. Pandey et al.",
+    "publicationStatus": "Published paper",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "rl-flow-control",
+    "name": "Reinforcement learning for active flow control",
+    "subjects": [
+      "Fluid mechanics"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Reinforcement learning",
+    "evidence": [
+      "Simulation"
+    ],
+    "summary": "Learns jet actuation around a cylinder by interacting with a simulated wake to reduce drag.",
+    "limits": "A reward-driven policy rather than a language-model researcher. The cited study uses a two-dimensional simulation at a specified moderate Reynolds number; it does not demonstrate general turbulent-flow or real-device control.",
+    "sources": [
+      {
+        "label": "Reinforcement learning for active flow control — primary source",
+        "url": "https://arxiv.org/abs/1808.07664"
+      },
+      {
+        "label": "Reviewed version v5",
+        "url": "https://arxiv.org/abs/1808.07664v5"
+      }
+    ],
+    "credit": "J. Rabault et al.",
+    "publicationStatus": "Published paper",
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion"
+  },
+  {
+    "id": "chemcrow",
+    "name": "ChemCrow",
+    "subjects": [
+      "Chemical physics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A chemistry language agent connects expert-designed computational tools with robotic synthesis. The study reports execution of selected syntheses and assistance in discovering a chromophore.",
+    "limits": "Tool access and expert evaluation are central. The authors found that an LLM evaluator failed to distinguish some incorrect baseline answers, limiting reliance on automated judging.",
+    "sources": [
+      {
+        "label": "ChemCrow: Augmenting large-language models with chemistry tools",
+        "url": "https://arxiv.org/abs/2304.05376"
+      },
+      {
+        "label": "Augmenting large language models with chemistry tools, published article",
+        "url": "https://www.nature.com/articles/s42256-024-00832-8"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "credit": "Andres M. Bran and collaborators",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "chemputation-literature-validation",
+    "name": "Chemputation literature validation",
+    "subjects": [
+      "Chemical physics"
+    ],
+    "kind": "Agent study",
+    "method": "LLM agent",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "An LLM workflow extracts published synthesis procedures, translates them into a chemical programming language, simulates execution against a hardware setup, and runs selected procedures on a robotic chemistry system.",
+    "limits": "The reported demonstrations concern reproduction of selected literature syntheses. Successful translation and execution do not prove that every source procedure is correct or that all chemical hazards are eliminated.",
+    "sources": [
+      {
+        "label": "Validation of the Scientific Literature via Chemputation Augmented by Large Language Models",
+        "url": "https://arxiv.org/abs/2410.06384"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "credit": "Sebastian Pagel, Michael Jirasek, and Leroy Cronin",
+    "publicationStatus": "Preprint"
+  },
+  {
+    "id": "coscientist",
+    "name": "Coscientist",
+    "subjects": [
+      "Chemical physics"
+    ],
+    "kind": "Agent study",
+    "method": "Multi-agent LLM",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A language-model planner coordinates search, documentation, code execution, and laboratory automation. Demonstrations include chemical synthesis planning, instrument operation, and optimization of palladium-catalysed cross-coupling reactions.",
+    "limits": "Autonomy differs across tasks. Expert-configured tools and laboratory infrastructure remain essential, and some module tests evaluate planning or documentation handling rather than new experimental discoveries.",
+    "sources": [
+      {
+        "label": "Autonomous chemical research with large language models",
+        "url": "https://www.nature.com/articles/s41586-023-06792-0"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Expansion",
+    "credit": "Daniil A. Boiko, Robert MacKnight, Ben Kline, and Gabe Gomes",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "mattergen",
+    "name": "MatterGen",
+    "subjects": [
+      "Chemical physics"
+    ],
+    "kind": "Generative model",
+    "method": "Generative model",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A diffusion model generates inorganic crystal structures and can be fine-tuned toward desired properties. Computational evaluations are accompanied by synthesis and property measurement of one generated structure as a proof of concept.",
+    "limits": "MatterGen is a specialized generative model, not a tool-using LLM agent. One experimental validation does not establish synthesizability or property accuracy for the full generated catalogue.",
+    "sources": [
+      {
+        "label": "A generative model for inorganic materials design",
+        "url": "https://www.nature.com/articles/s41586-025-08628-5"
+      },
+      {
+        "label": "Earlier author preprint",
+        "url": "https://arxiv.org/abs/2312.03687"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "credit": "Claudio Zeni and collaborators",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "a-lab",
+    "name": "A-Lab",
+    "subjects": [
+      "Chemical physics"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Other ML",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "An autonomous inorganic-synthesis laboratory combines literature-derived recipe models, thermodynamic reasoning, active learning, robotic experiments, and diffraction analysis to select and refine synthesis attempts.",
+    "limits": "The January 2026 correction revised phase-identification and novelty claims. It clarified that novelty meant new to the prediction platform, not necessarily new to science; this is not a conversational LLM agent.",
+    "sources": [
+      {
+        "label": "An autonomous laboratory for the accelerated synthesis of inorganic materials, corrected article",
+        "url": "https://www.nature.com/articles/s41586-023-06734-w"
+      },
+      {
+        "label": "Author Correction, January 2026",
+        "url": "https://www.nature.com/articles/s41586-025-09992-y"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Full paper",
+    "origin": "Expansion",
+    "credit": "Nathan J. Szymanski and collaborators",
+    "publicationStatus": "Published paper"
+  },
+  {
+    "id": "mobile-robotic-chemist",
+    "name": "Mobile robotic chemist",
+    "subjects": [
+      "Chemical physics"
+    ],
+    "kind": "Non-LLM comparator",
+    "method": "Other ML",
+    "evidence": [
+      "Lab experiment"
+    ],
+    "summary": "A mobile laboratory robot uses Bayesian search to choose experiments on photocatalyst mixtures for hydrogen production, reporting improved activity over its initial formulations.",
+    "limits": "This is a specialized optimization loop with researcher-defined objectives and experimental space, not a language-model scientist. Its measured improvement is specific to the studied photocatalysis setup.",
+    "sources": [
+      {
+        "label": "A mobile robotic chemist",
+        "url": "https://www.nature.com/articles/s41586-020-2442-2"
+      }
+    ],
+    "checked": "2026-12-09",
+    "verification": "Primary abstract",
+    "origin": "Expansion",
+    "credit": "Benjamin Burger and collaborators",
+    "publicationStatus": "Published paper"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "General physics",
+    "symbol": "∂",
+    "scope": "Model exploration, physical-law recovery and research workflows."
+  },
+  {
+    "name": "Quantum mechanics & information",
+    "symbol": "ψ",
+    "scope": "States, quantum devices, control, measurement and information."
+  },
+  {
+    "name": "Error correction",
+    "symbol": "⊕",
+    "scope": "Code discovery, decoding and fault-tolerant circuits."
+  },
+  {
+    "name": "Quantum algorithms",
+    "symbol": "U",
+    "scope": "Program synthesis, circuit compilation and complexity."
+  },
+  {
+    "name": "Many-body physics",
+    "symbol": "⋮",
+    "scope": "Interacting systems, tensor networks and collective behavior."
+  },
+  {
+    "name": "Field theory",
+    "symbol": "ϕ",
+    "scope": "Particle models, amplitudes and field-theoretic computation."
+  },
+  {
+    "name": "Gravity",
+    "symbol": "g",
+    "scope": "Cosmological inference and constrained string-theory model searches."
+  },
+  {
+    "name": "Fluid mechanics",
+    "symbol": "∇",
+    "scope": "Flow simulation, numerical checks and feedback control."
+  },
+  {
+    "name": "Chemical physics",
+    "symbol": "χ",
+    "scope": "Molecules, materials, electronic structure and laboratory automation."
+  },
+  {
+    "name": "Tools & benchmarks",
+    "symbol": "⌘",
+    "scope": "Interfaces, evaluation tasks and supporting infrastructure."
+  }
+]
